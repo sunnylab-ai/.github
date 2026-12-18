@@ -1,13 +1,18 @@
 # Sunny Lab
 
-We are an independent AI research group exploring machine learning and quantum computing.
+[Visit Sunny Lab](https://sunnylab-ai.github.io/)
 
-We read papers together, reproduce experiments and compare results. Our work starts with a question that another member can test.
+Sunny Lab is an independent AI research lab. We build and evaluate AI agents and investigate how machine learning systems can use classical and quantum computers.
 
-### Research interests
+## Research areas
 
-- **AI agents** — How can we tell when a generated answer is supported by its sources?
-- **Machine learning** — Which baselines and evaluation methods make comparisons useful?
-- **Quantum machine learning** — When do hybrid models offer an advantage over classical methods?
+- **AI agents** — Planning, tool use and evidence-based answers.
+- **Machine learning** — How models generalize when data changes.
+- **Quantum computing** — The effects of noise and circuit depth on computation.
+- **Quantum machine learning** — Comparing hybrid and classical models under equal compute budgets.
 
-We aim to publish reproducible code, methods and findings, including negative results, once the team has reviewed them.
+## First lab challenge · Build your own AI agent
+
+Each member chooses a task, builds an agent and invites a teammate to test it on a new input. Our first question is simple. **When does giving an agent a tool improve its answer over the same model alone?**
+
+We plan to publish reviewed experiments with reproducible instructions, results and limitations.
